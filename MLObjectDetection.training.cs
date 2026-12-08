@@ -18,7 +18,7 @@ namespace MLObjectDetection
 {
     public partial class MLObjectDetection
     {
-        public const string RetrainFilePath = @"C:\Stop-Signs\StopSignCoco.json.json";
+        public const string RetrainFilePath = @"C:\repos\MLdotNet\MLObjectDetection\Dataset\StopSignCoco.json.json";
         public const int TrainingImageWidth = 800;
         public const int TrainingImageHeight = 600;
 
