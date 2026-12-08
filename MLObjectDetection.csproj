@@ -8,6 +8,10 @@
     <Compile Remove="Coco\**" />
     <EmbeddedResource Remove="Coco\**" />
     <None Remove="Coco\**" />
+    <Compile Remove="MLObjectDetection_ConsoleApp\**;MLObjectDetection_WebApi\**" />
+    <Content Remove="MLObjectDetection_ConsoleApp\**;MLObjectDetection_WebApi\**" />
+    <EmbeddedResource Remove="MLObjectDetection_ConsoleApp\**;MLObjectDetection_WebApi\**" />
+    <None Remove="MLObjectDetection_ConsoleApp\**;MLObjectDetection_WebApi\**" />
   </ItemGroup>
   <ItemGroup>
     <PackageReference Include="Microsoft.Bcl.Memory" Version="10.0.8" />

@@ -1,0 +1,13 @@
+{
+  "profiles": {
+    "MLObjectDetection_WebApi": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "launchUrl": "swagger",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:51197;http://localhost:51198"
+    }
+  }
+}
